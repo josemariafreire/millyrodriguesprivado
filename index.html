@@ -165,5 +165,26 @@ document.addEventListener("timeupdate",e=>{
 },true);
 render();
 </script>
+<script>
+/* MELO: leva o ?melo= e as UTMs recebidos da presell até os links de checkout */
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (!q.get('melo')) return;
+  function apply(a) {
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('https://xyronbot.com.br/') !== 0) return;
+    try {
+      var u = new URL(href);
+      q.forEach(function (v, k) { if (v && !u.searchParams.has(k)) u.searchParams.set(k, v); });
+      a.setAttribute('href', u.href);
+    } catch (e) {}
+  }
+  document.querySelectorAll('a[href]').forEach(apply);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (a) apply(a);
+  }, true);
+})();
+</script>
 </body>
 </html>
