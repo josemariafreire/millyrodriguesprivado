@@ -127,7 +127,7 @@ function render(){
       :`<img class="pv" src="${p.src}" alt="" draggable="false">`;
     return `<article class="card"><div class="ph"><img class="avatar" src="${AV}" alt=""><div><b>Milly Rodrigues</b><small>@eumillyrodrigues · ${p.d}</small></div></div>
     <div class="txt">${p.t}</div>
-    <div class="media" oncontextmenu="return false">${pv}<div class="cz">${ic.lock}<span>Assine para ver o vídeo completo</span></div></div>
+    <div class="media ${p.type==="video"?"cens":""}" oncontextmenu="return false">${pv}<div class="cz">${ic.lock}<span>Assine para ver o vídeo completo</span></div></div>
     <div class="acts"><div><button class="ib ${S.likes.includes(p.id)?"on":""}" data-l="${p.id}">${ic.heart}</button><button class="ib" data-c="1">${ic.chat}</button><button class="ib" data-tip="1">${ic.usd}</button></div><button class="ib ${S.saved.includes(p.id)?"on":""}" data-b="${p.id}" style="${S.saved.includes(p.id)?"color:var(--a1)":""}">${ic.bm}</button></div></article>`}).join("");
   applySound();
 }
@@ -161,7 +161,7 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("timeupdate",e=>{
   const v=e.target;if(!v.matches||!v.matches("video.pv"))return;
-  const m=v.closest(".media");if(m)m.classList.toggle("cens",v.currentTime>=(+v.dataset.blur||10));
+  const m=v.closest(".media");if(m)m.classList.add("cens");
 },true);
 render();
 </script>
