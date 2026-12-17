@@ -1,0 +1,19 @@
+Foto de perfil (avatar):
+Arquivo local: foto-perfil-millyrodrigues.jpg
+Original: https://pub-e2a19f6c8a2c4e5c9b330c5093df2585.r2.dev/WhatsApp%20Image%202026-11-30%20at%2011.58.25.jpeg
+Uso na página: <img class="avatar"> e avatar dos posts (constante AV)
+
+Foto de capa (banner):
+Arquivo local: foto-capa-millyrodrigues.jpg
+Original: https://pub-2740523ba6b94243b6ba2be80f8df683.r2.dev/WhatsApp%20Image%202026-11-30%20at%2011.58.26.jpeg
+Uso na página: <div class="banner"><img>
+
+Vídeo do slot 1 (post 1):
+Arquivo local: slot1-millyrodrigues.mp4
+Original: https://pub-7dd3543ef91a447dae59c4a5d9f81ff0.r2.dev/WhatsApp%20Video%202026-11-30%20at%2011.58.24.mp4
+Texto do post: Prévia do privado 🔥 — Hoje
+
+Vídeo do slot 2 (post 2):
+Arquivo local: slot2-millyrodrigues.mp4
+Original: https://pub-f7803e876b4d470b864f963bf4e13af4.r2.dev/WhatsApp%20Video%202026-11-30%20at%2011.58.25.mp4
+Texto do post: Prévia do privado 🔥 — Ontem
